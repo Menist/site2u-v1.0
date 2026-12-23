@@ -1,8 +1,6 @@
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://site2u.by',
-  trailingSlash: 'always',
-  integrations: [sitemap()],
+  site: 'https://menist.github.io',
+  base: '/site2u-v1.0/',
 });
